@@ -6,8 +6,26 @@
 
 header {
     display: flex;
+    background-color: #d7aaf0;
+    color: black;
+    justify-content: space-between;
+    margin-bottom: 50px;
+    padding: 30px 40px;
 }
 
-nav {
+.links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
     
+}
+
+.link {
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    text-decoration: none;
+    gap: 50px;
 }
